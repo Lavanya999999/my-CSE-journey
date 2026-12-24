@@ -1,7 +1,7 @@
 #My CSE Journey
 
-Hi! I am a B.Tec student.
-THis repoistry contains my daily learning practice.
+Hi! I am a B.Tech student.
+This repository contains my daily learning practice.
 
 #Launguages
 - C programming
